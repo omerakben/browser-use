@@ -19,7 +19,7 @@ dependencies = [
     "posthog>=3.7.0",
     "playwright>=1.52.0",
     "markdownify==1.1.0",
-    "langchain-core==0.3.63",
+    "langchain-core==0.3.81",
     "langchain-openai==0.3.19",
     "langchain-anthropic==0.3.14",
     "langchain-ollama==0.3.3",
